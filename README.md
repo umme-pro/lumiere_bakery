@@ -6,9 +6,18 @@ Welcome to the official repository for **Lumière Bakery**, a premium, visually 
 ---
 
 ## 🔗 Open the Website
-The local development server is running in your workspace! You can open the live website instantly by clicking the link below:
 
-👉 **[Launch Lumière Bakery Website (http://localhost:5173/)](http://localhost:5173/)**
+### Option 1: Live Hosted Site (GitHub Pages)
+Once GitHub Actions finishes building, you can open and share your website directly on GitHub:
+
+👉 **[Lumière Bakery Live on GitHub Pages (https://umme-pro.github.io/lumiere_bakery/)](https://umme-pro.github.io/lumiere_bakery/)**
+
+---
+
+### Option 2: Local Development Server
+The local server is running in your workspace! You can open and edit the site instantly:
+
+👉 **[Launch Local Development Server (http://localhost:5173/)](http://localhost:5173/)**
 
 If the server is ever stopped, you can boot it back up with:
 ```powershell
